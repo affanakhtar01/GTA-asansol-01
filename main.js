@@ -3,11 +3,11 @@
 // and wires responsive HUD controls, mobile virtual joystick, and Asset Manifest drawer.
 
 import { QUALITY_PRESETS, MISSING_EXTERNAL_ASSETS } from './config.js';
-import { LightingAndSky } from './systems/lightingAndSky.js';
-import { AssetLibrary } from './systems/assetLibrary.js';
-import { buildRoadNetwork } from './systems/roadNetwork.js';
-import { buildAsansolCity } from './systems/cityBuilder.js';
-import { CameraController } from './systems/cameraController.js';
+import { LightingAndSky } from './lightingAndSky.js';
+import { AssetLibrary } from './assetLibrary.js';
+import { buildRoadNetwork } from './roadNetwork.js';
+import { buildAsansolCity } from './cityBuilder.js';
+import { CameraController } from './cameraController.js';
 
 const $ = (id) => document.getElementById(id);
 
