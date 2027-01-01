@@ -1,0 +1,14 @@
+{
+  "name": "gta-asansol",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stage 1 graphics-first 3D Indian city environment inspired by Asansol, West Bengal (Babylon.js).",
+  "scripts": {
+    "start": "node server.mjs",
+    "build:textures": "python3 scripts/generate_textures.py",
+    "build:models": "python3 scripts/build_assets.py",
+    "validate:models": "python3 scripts/validate_glbs.py",
+    "build:assets": "python3 scripts/generate_textures.py && python3 scripts/build_assets.py && python3 scripts/validate_glbs.py"
+  }
+}

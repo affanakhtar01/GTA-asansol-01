@@ -1,0 +1,294 @@
+{
+  "assets": [
+    {
+      "file": "ashoka_tree.glb",
+      "bytes": 205836,
+      "triangles": 232,
+      "materials": 2,
+      "boundsMin": [
+        -2.67,
+        -0.06,
+        -2.73
+      ],
+      "boundsMax": [
+        2.74,
+        7.61,
+        2.65
+      ]
+    },
+    {
+      "file": "auto_rickshaw.glb",
+      "bytes": 58400,
+      "triangles": 1560,
+      "materials": 10,
+      "boundsMin": [
+        -0.65,
+        0.0,
+        -1.39
+      ],
+      "boundsMax": [
+        0.65,
+        1.78,
+        1.43
+      ]
+    },
+    {
+      "file": "commercial_4f_modern.glb",
+      "bytes": 1520056,
+      "triangles": 3376,
+      "materials": 9,
+      "boundsMin": [
+        -6.18,
+        0.0,
+        -5.78
+      ],
+      "boundsMax": [
+        6.18,
+        17.3,
+        5.89
+      ]
+    },
+    {
+      "file": "commuter_bike.glb",
+      "bytes": 32064,
+      "triangles": 836,
+      "materials": 7,
+      "boundsMin": [
+        -0.34,
+        0.0,
+        -0.95
+      ],
+      "boundsMax": [
+        0.34,
+        1.03,
+        0.95
+      ]
+    },
+    {
+      "file": "corner_bazaar_2f.glb",
+      "bytes": 1569540,
+      "triangles": 1600,
+      "materials": 9,
+      "boundsMin": [
+        -5.61,
+        0.0,
+        -5.61
+      ],
+      "boundsMax": [
+        5.61,
+        9.51,
+        6.36
+      ]
+    },
+    {
+      "file": "electric_pole.glb",
+      "bytes": 27368,
+      "triangles": 808,
+      "materials": 4,
+      "boundsMin": [
+        -1.15,
+        0.0,
+        -0.22
+      ],
+      "boundsMax": [
+        1.15,
+        9.2,
+        0.44
+      ]
+    },
+    {
+      "file": "indian_hatchback.glb",
+      "bytes": 61684,
+      "triangles": 1696,
+      "materials": 8,
+      "boundsMin": [
+        -0.95,
+        0.0,
+        -1.85
+      ],
+      "boundsMax": [
+        0.95,
+        1.51,
+        1.89
+      ]
+    },
+    {
+      "file": "indian_sedan.glb",
+      "bytes": 67872,
+      "triangles": 1756,
+      "materials": 8,
+      "boundsMin": [
+        -0.96,
+        0.0,
+        -2.13
+      ],
+      "boundsMax": [
+        0.96,
+        1.44,
+        2.14
+      ]
+    },
+    {
+      "file": "midrise_apartment_5f.glb",
+      "bytes": 1647528,
+      "triangles": 4566,
+      "materials": 10,
+      "boundsMin": [
+        -6.98,
+        0.0,
+        -5.76
+      ],
+      "boundsMax": [
+        6.98,
+        18.6,
+        6.75
+      ]
+    },
+    {
+      "file": "neem_tree.glb",
+      "bytes": 262728,
+      "triangles": 1226,
+      "materials": 2,
+      "boundsMin": [
+        -3.44,
+        -0.13,
+        -4.13
+      ],
+      "boundsMax": [
+        4.29,
+        8.13,
+        3.94
+      ]
+    },
+    {
+      "file": "road_barricade.glb",
+      "bytes": 16496,
+      "triangles": 280,
+      "materials": 3,
+      "boundsMin": [
+        -1.71,
+        0.0,
+        -0.33
+      ],
+      "boundsMax": [
+        1.71,
+        1.08,
+        0.33
+      ]
+    },
+    {
+      "file": "rooftop_props.glb",
+      "bytes": 429860,
+      "triangles": 544,
+      "materials": 5,
+      "boundsMin": [
+        -0.58,
+        0.0,
+        -0.58
+      ],
+      "boundsMax": [
+        1.76,
+        1.99,
+        0.58
+      ]
+    },
+    {
+      "file": "shophouse_3f_heritage.glb",
+      "bytes": 1668272,
+      "triangles": 2754,
+      "materials": 12,
+      "boundsMin": [
+        -5.48,
+        0.0,
+        -5.34
+      ],
+      "boundsMax": [
+        5.48,
+        12.75,
+        6.49
+      ]
+    },
+    {
+      "file": "street_furniture.glb",
+      "bytes": 19584,
+      "triangles": 332,
+      "materials": 4,
+      "boundsMin": [
+        -0.96,
+        0.0,
+        -0.31
+      ],
+      "boundsMax": [
+        1.94,
+        1.05,
+        0.23
+      ]
+    },
+    {
+      "file": "streetlight_pole.glb",
+      "bytes": 10720,
+      "triangles": 168,
+      "materials": 4,
+      "boundsMin": [
+        -0.21,
+        0.0,
+        -0.21
+      ],
+      "boundsMax": [
+        0.21,
+        7.22,
+        2.41
+      ]
+    },
+    {
+      "file": "toto_erickshaw.glb",
+      "bytes": 58980,
+      "triangles": 1472,
+      "materials": 9,
+      "boundsMin": [
+        -0.61,
+        0.0,
+        -1.37
+      ],
+      "boundsMax": [
+        0.61,
+        1.91,
+        1.41
+      ]
+    },
+    {
+      "file": "traffic_signal.glb",
+      "bytes": 23132,
+      "triangles": 536,
+      "materials": 5,
+      "boundsMin": [
+        -0.24,
+        0.0,
+        -0.23
+      ],
+      "boundsMax": [
+        4.2,
+        5.91,
+        0.41
+      ]
+    },
+    {
+      "file": "vendor_cart.glb",
+      "bytes": 50844,
+      "triangles": 1584,
+      "materials": 7,
+      "boundsMin": [
+        -0.78,
+        0.0,
+        -1.19
+      ],
+      "boundsMax": [
+        0.78,
+        2.34,
+        1.48
+      ]
+    }
+  ],
+  "totalTriangles": 25326,
+  "totalKB": 7549.8
+}
